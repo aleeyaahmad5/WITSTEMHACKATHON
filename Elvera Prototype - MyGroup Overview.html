@@ -1614,20 +1614,21 @@
             <div style="position:absolute;top:20px;left:20px;">
               <div
                 style="background:rgba(255,255,255,0.25);border-radius:20px;padding:6px 14px;font-size:12px;font-weight:600;color:white;">
-                First Nations · Regional</div>
+                Regional · CALD</div>
             </div>
             <div style="color:white;">
-              <div style="font-size:26px;font-weight:700;margin-bottom:4px;letter-spacing:-0.5px;">Jirra Bennett</div>
-              <div style="font-size:14px;opacity:0.85;margin-bottom:14px;">Environmental Scientist · CSIRO</div>
+              <div style="font-size:26px;font-weight:700;margin-bottom:4px;letter-spacing:-0.5px;">Maya Torres</div>
+              <div style="font-size:14px;opacity:0.85;margin-bottom:14px;">Cybersecurity Analyst · Telstra</div>
               <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;">
-                <span style="background:rgba(255,255,255,0.2);border-radius:20px;padding:5px 12px;font-size:12px;">🌿
-                  Env. Science</span>
+                <span style="background:rgba(255,255,255,0.2);border-radius:20px;padding:5px 12px;font-size:12px;">🔐
+                  Cybersecurity</span>
                 <span style="background:rgba(255,255,255,0.2);border-radius:20px;padding:5px 12px;font-size:12px;">📍
-                  Mildura, VIC</span>
+                  Regional VIC</span>
               </div>
               <div
                 style="background:rgba(255,255,255,0.15);border-radius:14px;padding:14px;font-size:14px;line-height:1.55;font-style:italic;">
-                &ldquo;At 17, I genuinely didn&rsquo;t think anyone from my town could do this job.&rdquo;</div>
+                &ldquo;I grew up regionally, failed my first coding test, and now I work in cloud security. Year 11 me
+                had no idea this was possible.&rdquo;</div>
             </div>
           </div>
           <!-- Card 1: Aaliyah Rahman -->
@@ -2013,6 +2014,10 @@
 
           <div class="onboarding-body">
             <div class="chip-grid">
+              <div class="chip selected" onclick="this.classList.toggle('selected')">
+                <i class="ph ph-lock chip-icon"></i>
+                <span class="chip-label">Cybersecurity</span>
+              </div>
               <div class="chip" onclick="this.classList.toggle('selected')">
                 <i class="ph ph-code chip-icon"></i>
                 <span class="chip-label">Software</span>
@@ -2040,9 +2045,73 @@
             </div>
           </div>
 
-          <button class="btn btn-primary" onclick="goTo('screen-6')">
+          <button class="btn btn-primary" onclick="goTo('screen-5b')">
             Continue
             <i class="ph ph-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- =========== SCREEN 5B: GOALS =========== -->
+      <div class="screen" id="screen-5b">
+        <div class="status-bar">
+          <span class="status-time">9:41</span>
+          <div class="status-icons">
+            <i class="ph-fill ph-cell-signal-high"></i>
+            <i class="ph-fill ph-wifi-high"></i>
+            <i class="ph-fill ph-battery-full"></i>
+          </div>
+        </div>
+        <div class="nav-bar">
+          <button class="nav-back" onclick="goTo('screen-5')"><i class="ph ph-caret-left"></i> Back</button>
+        </div>
+        <div class="onboarding">
+          <div class="progress-track">
+            <div class="progress-segment complete"></div>
+            <div class="progress-segment complete"></div>
+            <div class="progress-segment complete"></div>
+            <div class="progress-segment complete"></div>
+            <div class="progress-segment active"></div>
+          </div>
+          <div class="onboarding-question">What are you looking for?</div>
+          <div class="onboarding-helper">We&rsquo;ll prioritise role models who match your goal. Pick as many as you
+            like.</div>
+          <div class="onboarding-body">
+            <div class="chip-grid">
+              <div class="chip selected" onclick="this.classList.toggle('selected')">
+                <i class="ph ph-sparkle chip-icon"></i>
+                <span class="chip-label">Inspiration</span>
+              </div>
+              <div class="chip" onclick="this.classList.toggle('selected')">
+                <i class="ph ph-map-trifold chip-icon"></i>
+                <span class="chip-label">Career pathways</span>
+              </div>
+              <div class="chip" onclick="this.classList.toggle('selected')">
+                <i class="ph ph-heart chip-icon"></i>
+                <span class="chip-label">Confidence</span>
+              </div>
+              <div class="chip" onclick="this.classList.toggle('selected')">
+                <i class="ph ph-users chip-icon"></i>
+                <span class="chip-label">Mentorship</span>
+              </div>
+              <div class="chip" onclick="this.classList.toggle('selected')">
+                <i class="ph ph-graduation-cap chip-icon"></i>
+                <span class="chip-label">Uni pathways</span>
+              </div>
+              <div class="chip" onclick="this.classList.toggle('selected')">
+                <i class="ph ph-currency-dollar chip-icon"></i>
+                <span class="chip-label">Scholarships</span>
+              </div>
+            </div>
+          </div>
+          <div class="reassurance">
+            <i class="ph ph-lock-simple"></i>
+            <div class="reassurance-text">Identity is always optional and user-controlled. Elevra never forces you to
+              label yourself.</div>
+          </div>
+          <button class="btn btn-primary" onclick="goTo('screen-6')">
+            Find my matches
+            <i class="ph ph-sparkle"></i>
           </button>
         </div>
       </div>
@@ -2159,906 +2228,996 @@
         </div>
 
         <div class="match-list">
-          <!-- Jirra first — best match for Jessie's profile (First Nations, Regional, Env. Science) -->
-          <div class="match-card" onclick="goTo('screen-11b')">
-            <div class="match-photo" style="background:linear-gradient(135deg,#4a7c6f,#1e3d34);">J</div>
+          <!-- Maya first — best match for Aaliyah (cybersecurity, regional, CALD) -->
+          <div class="match-card" onclick="goTo('screen-11c')">
+            <div class="match-photo" style="background:linear-gradient(135deg,#C95F4A,#7a2e1e);">M</div>
             <div class="match-info">
-              <div class="match-name">Jirra Bennett</div>
-              <div class="match-role">Environmental Scientist at CSIRO</div>
+              <div class="match-name">Maya Torres</div>
+              <div class="match-role">Cybersecurity Analyst at Telstra</div>
               <div class="match-tags">
-                <span class="tag">First Nations</span>
                 <span class="tag">Regional</span>
-                <span class="tag">Env. Science</span>
-              </div>
-              <div class="match-teaser">From Mildura. Grew up thinking this career wasn't for someone like her.</div>
-              <div class="match-cta">
-                <span>Read her story</span>
-                <i class="ph ph-arrow-right"></i>
-              </div>
-            </div>
-          </div>
-
-          <div class="match-card" onclick="goTo('screen-11')">
-            <div class="match-photo">A</div>
-            <div class="match-info">
-              <div class="match-name">Aaliyah Rahman</div>
-              <div class="match-role">AI Engineer at CSIRO</div>
-              <div class="match-tags">
-                <span class="tag">First in family</span>
-                <span class="tag">Regional</span>
-                <span class="tag">Neurodivergent</span>
-              </div>
-              <div class="match-teaser">Failed Year 11 maths. Now builds language models.</div>
-              <div class="match-cta">
-                <span>Read her story</span>
-                <i class="ph ph-arrow-right"></i>
-              </div>
-            </div>
-          </div>
-
-          <div class="match-card">
-            <div class="match-photo amber">M</div>
-            <div class="match-info">
-              <div class="match-name">Mei Chen</div>
-              <div class="match-role">Robotics PhD at Monash</div>
-              <div class="match-tags">
                 <span class="tag">CALD</span>
-                <span class="tag">Neurodivergent</span>
+                <span class="tag">Cybersecurity</span>
               </div>
-              <div class="match-teaser">Came to Australia at 14 with no English. Now teaches robots to see.</div>
-              <div class="match-cta">
-                <span>Read her story</span>
-                <i class="ph ph-arrow-right"></i>
-              </div>
-            </div>
-          </div>
-
-          <div class="match-card">
-            <div class="match-photo purple">S</div>
-            <div class="match-info">
-              <div class="match-name">Sarah O'Connor</div>
-              <div class="match-role">Software Developer at Atlassian</div>
-              <div class="match-tags">
-                <span class="tag">ADHD</span>
-                <span class="tag">Late diagnosis</span>
-              </div>
-              <div class="match-teaser">Diagnosed with ADHD at 22. Found her superpower in code.</div>
-              <div class="match-cta">
-                <span>Read her story</span>
-                <i class="ph ph-arrow-right"></i>
-              </div>
-            </div>
-          </div>
-
-          <!-- Missing story card -->
-          <div class="match-card" onclick="goTo('screen-missing')"
-            style="border:1.5px dashed var(--border-strong);background:var(--bg-secondary);">
-            <div class="match-photo" style="background:var(--bg-tertiary);color:var(--text-tertiary);">?</div>
-            <div class="match-info">
-              <div class="match-name" style="color:var(--text-secondary);">Your exact match</div>
-              <div class="match-role" style="color:var(--text-tertiary);">First Nations · Regional · Env. Science · Year
-                11</div>
-              <div class="match-teaser" style="color:var(--text-tertiary);font-style:italic;">We're looking for her. 47
-                users share your profile — 0 exact stories found yet.</div>
-              <div class="match-cta" style="color:var(--primary);">
-                <span>See the gap</span>
-                <i class="ph ph-arrow-right"></i>
-              </div>
-            </div>
-          </div>
-
-          <div class="spacer-md"></div>
-        </div>
-
-        <div class="tab-bar">
-          <div class="tab-item">
-            <i class="ph ph-house"></i>
-            <span class="tab-label">Home</span>
-          </div>
-          <div class="tab-item active">
-            <i class="ph-fill ph-compass"></i>
-            <span class="tab-label">Matches</span>
-          </div>
-          <div class="tab-item" onclick="goTo('screen-12')">
-            <i class="ph ph-bookmark-simple"></i>
-            <span class="tab-label">Programs</span>
-          </div>
-          <div class="tab-item" onclick="goTo('screen-profile')">
-            <i class="ph ph-user-circle"></i>
-            <span class="tab-label">Profile</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- =========== SCREEN 11: STORY DETAIL =========== -->
-      <div class="screen" id="screen-11">
-        <div class="story-hero">
-          <div class="story-hero-overlay">
-            <button onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i></button>
-            <button><i class="ph ph-heart"></i></button>
-          </div>
-          A
-        </div>
-
-        <div class="story-meta">
-          <div class="story-name">Aaliyah Rahman</div>
-          <div class="story-role">AI Engineer at CSIRO</div>
-          <div class="story-loc"><i class="ph ph-map-pin"></i> Melbourne, VIC</div>
-        </div>
-
-        <div class="story-section">
-          <div class="story-section-label">At your age, I was…</div>
-          <div class="story-section-text">Failing Year 11 advanced maths and convinced I wasn't a "STEM person." My
-            teacher suggested I drop to general maths.</div>
-        </div>
-
-        <div class="story-section">
-          <div class="story-section-label">What changed it for me</div>
-          <div class="story-section-text">I found a free YouTube channel teaching Python through making art. Suddenly
-            maths had a purpose — it made things happen on screen.</div>
-        </div>
-
-        <div class="timeline-section">
-          <div class="section-heading">Her journey</div>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-year">2015</div>
-              <i class="ph ph-trend-down timeline-icon"></i>
-              <div class="timeline-text">Failed Year 11 advanced maths</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2017</div>
-              <i class="ph ph-laptop timeline-icon"></i>
-              <div class="timeline-text">Discovered Python through YouTube</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2019</div>
-              <i class="ph ph-graduation-cap timeline-icon"></i>
-              <div class="timeline-text">Accepted into Monash IT</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2023</div>
-              <i class="ph ph-briefcase timeline-icon"></i>
-              <div class="timeline-text">First job at CSIRO</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2025</div>
-              <i class="ph ph-microphone timeline-icon"></i>
-              <div class="timeline-text">Spoke at GovHack 2025</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="quote-card">
-          <div class="quote-mark"><i class="ph-fill ph-quotes"></i></div>
-          <div class="quote-text">You don't have to be the smartest in the room. You just have to be the one who keeps
-            showing up.</div>
-          <div class="quote-author">— Aaliyah</div>
-        </div>
-
-        <div class="programs-section">
-          <div class="section-heading">What helped Aaliyah — available near you</div>
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-robot"></i></div>
-            <div class="program-info">
-              <div class="program-name">Robogals Workshop</div>
-              <div class="program-loc">Melbourne · 5km away</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
-            </div>
-          </div>
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-graduation-cap"></i></div>
-            <div class="program-info">
-              <div class="program-name">Monash IT Pathways</div>
-              <div class="program-loc">On campus</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
-            </div>
-          </div>
-
-          <div class="btn-stack" style="padding: 16px 0 0;">
-            <button class="btn btn-primary" onclick="goTo('screen-12')">
-              See all programs near you
+              <div class="match-teaser">Grew up regionally, failed her first coding test. Now secures cloud
+                infrastructure.</div>
+              <span>Read her story</span>
               <i class="ph ph-arrow-right"></i>
-            </button>
+            </div>
           </div>
         </div>
 
-        <div class="spacer-md"></div>
-      </div>
-
-      <!-- =========== SCREEN 11B: STORY DETAIL - JIRRA BENNETT =========== -->
-      <div class="screen" id="screen-11b">
-        <div class="story-hero" style="background:linear-gradient(160deg,#4a7c6f,#1e3d34);">
-          <div class="story-hero-overlay">
-            <button onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i></button>
-            <button><i class="ph ph-heart"></i></button>
-          </div>
-          J
-        </div>
-        <div class="story-meta">
-          <div class="story-name">Jirra Bennett</div>
-          <div class="story-role">Environmental Scientist at CSIRO</div>
-          <div class="story-loc"><i class="ph ph-map-pin"></i> Mildura, VIC</div>
-        </div>
-        <div class="story-section">
-          <div class="story-section-label">At your age, I was&hellip;</div>
-          <div class="story-section-text">17 years old in Mildura, convinced that environmental science was for people
-            from Sydney or Melbourne &mdash; not someone like me. My school had no STEM club. I&rsquo;d never met a
-            scientist.</div>
-        </div>
-        <div class="story-section">
-          <div class="story-section-label">What changed it for me</div>
-          <div class="story-section-text">A Robogals volunteer came to our school. She was First Nations too. That was
-            the first time I&rsquo;d ever seen myself in this world. I found a regional scholarship online, applied, and
-            got in. That one moment changed everything.</div>
-        </div>
-        <div class="timeline-section">
-          <div class="section-heading">Her journey</div>
-          <div class="timeline">
-            <div class="timeline-item">
-              <div class="timeline-year">2014</div>
-              <i class="ph ph-question timeline-icon"></i>
-              <div class="timeline-text">Thought STEM wasn&rsquo;t for someone like her</div>
+        <div class="match-card" onclick="goTo('screen-11')">
+          <div class="match-photo">A</div>
+          <div class="match-info">
+            <div class="match-name">Aaliyah Rahman</div>
+            <div class="match-role">AI Engineer at CSIRO</div>
+            <div class="match-tags">
+              <span class="tag">First in family</span>
+              <span class="tag">Regional</span>
+              <span class="tag">Neurodivergent</span>
             </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2016</div>
-              <i class="ph ph-lightbulb timeline-icon"></i>
-              <div class="timeline-text">Met a First Nations Robogals volunteer &mdash; the first mirror she ever had
-              </div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2018</div>
-              <i class="ph ph-graduation-cap timeline-icon"></i>
-              <div class="timeline-text">Won a regional STEM scholarship</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2022</div>
-              <i class="ph ph-briefcase timeline-icon"></i>
-              <div class="timeline-text">Joined CSIRO as an Environmental Scientist</div>
-            </div>
-            <div class="timeline-item">
-              <div class="timeline-year">2025</div>
-              <i class="ph ph-microphone timeline-icon"></i>
-              <div class="timeline-text">Now mentors First Nations students in regional areas</div>
-            </div>
-          </div>
-        </div>
-        <div class="quote-card">
-          <div class="quote-mark"><i class="ph-fill ph-quotes"></i></div>
-          <div class="quote-text">You don&rsquo;t need a thousand role models. You just need to see one person who looks
-            like you &mdash; once. That&rsquo;s enough to change everything.</div>
-          <div class="quote-author">&mdash; Jirra</div>
-        </div>
-        <div class="programs-section">
-          <div class="section-heading">What helped Jirra &mdash; available near you</div>
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-robot"></i></div>
-            <div class="program-info">
-              <div class="program-name">Robogals Workshop</div>
-              <div class="program-loc">Regional NSW &middot; Free</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
-            </div>
-          </div>
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-leaf"></i></div>
-            <div class="program-info">
-              <div class="program-name">CSIRO Indigenous STEM Pathway</div>
-              <div class="program-loc">National &middot; Fully funded</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify: First Nations</div>
-            </div>
-          </div>
-          <div class="btn-stack" style="padding:16px 0 0;">
-            <button class="btn btn-primary" onclick="goTo('screen-missing')">
-              What if no one exactly matches me?
+            <div class="match-teaser">Failed Year 11 maths. Now builds language models.</div>
+            <div class="match-cta">
+              <span>Read her story</span>
               <i class="ph ph-arrow-right"></i>
-            </button>
-          </div>
-        </div>
-        <div class="spacer-md"></div>
-      </div>
-
-      <!-- =========== SCREEN MISSING: MISSING STORY ALERT =========== -->
-      <div class="screen" id="screen-missing">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
-          </div>
-        </div>
-        <div class="nav-bar">
-          <button class="nav-back" onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i> Back</button>
-        </div>
-        <div class="missing-content">
-          <div class="missing-icon">
-            <i class="ph ph-magnifying-glass"></i>
-          </div>
-          <div class="missing-title">You&rsquo;re a first.</div>
-          <div class="missing-text">We don&rsquo;t yet have a story from someone with your exact background.
-            That&rsquo;s not a failure &mdash; it&rsquo;s data. You&rsquo;ve just shown us exactly who we need to find
-            next.</div>
-          <div class="missing-card">
-            <div style="font-weight:600;margin-bottom:10px;font-size:14px;">Your profile combination:</div>
-            <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;">
-              <span
-                style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">First
-                Nations</span>
-              <span
-                style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">Regional
-                NSW</span>
-              <span
-                style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">Env.
-                Science</span>
-              <span
-                style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">Year
-                11</span>
-            </div>
-            <div style="font-size:13px;color:var(--text-secondary);">47 users with this combination are searching. 0
-              exact stories available.</div>
-          </div>
-          <div
-            style="background:var(--secondary-light);border-radius:var(--radius-lg);padding:18px;text-align:left;margin-bottom:28px;width:100%;">
-            <div
-              style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:6px;display:flex;align-items:center;gap:8px;">
-              <i class="ph ph-bell" style="color:var(--secondary);"></i> Your profile is on our Missing Stories list.
-            </div>
-            <div style="font-size:13px;color:var(--text-secondary);line-height:1.6;">We&rsquo;re actively reaching out
-              to First Nations women in environmental science from regional areas. We&rsquo;ll notify you when we find
-              her.</div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:10px;width:100%;">
-            <button class="btn btn-primary" onclick="goTo('screen-dashboard')">
-              See the full gap map
-              <i class="ph ph-chart-bar"></i>
-            </button>
-            <button class="btn"
-              style="border:1.5px solid var(--border-strong);background:transparent;color:var(--text-primary);"
-              onclick="goTo('screen-10')">
-              Browse closest matches
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- =========== SCREEN 12: ACTION HUB =========== -->
-      <div class="screen" id="screen-12">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
-          </div>
-        </div>
-        <div class="nav-bar">
-          <button class="nav-back" onclick="goTo('screen-11')"><i class="ph ph-caret-left"></i> Back</button>
-        </div>
-
-        <div class="page-header">
-          <div class="page-title">Your next step</div>
-          <div class="page-subtitle">Personalised based on what worked for women like you.</div>
-        </div>
-
-        <div class="personalisation-banner">
-          <div class="personalisation-tags">
-            <i class="ph-fill ph-sparkle"></i>
-            <span>Regional VIC · First in family · Year 11</span>
-          </div>
-          <i class="ph ph-pencil-simple" style="color: var(--text-tertiary);"></i>
-        </div>
-
-        <div class="filter-row">
-          <div class="filter-chip active">All (12)</div>
-          <div class="filter-chip">Scholarships</div>
-          <div class="filter-chip">Workshops</div>
-          <div class="filter-chip">Mentorship</div>
-          <div class="filter-chip">Free courses</div>
-        </div>
-
-        <div class="content">
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-robot"></i></div>
-            <div class="program-info">
-              <div class="program-name">Robogals — Build Your First Robot</div>
-              <div class="program-loc">Melbourne · 5km · Free · Starts Feb</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify · Recommended by Aaliyah
-              </div>
             </div>
           </div>
+        </div>
 
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-graduation-cap"></i></div>
-            <div class="program-info">
-              <div class="program-name">Monash IT Pathways Program</div>
-              <div class="program-loc">On campus · Fully funded</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify: First in family</div>
+        <div class="match-card">
+          <div class="match-photo amber">M</div>
+          <div class="match-info">
+            <div class="match-name">Mei Chen</div>
+            <div class="match-role">Robotics PhD at Monash</div>
+            <div class="match-tags">
+              <span class="tag">CALD</span>
+              <span class="tag">Neurodivergent</span>
             </div>
-          </div>
-
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-code"></i></div>
-            <div class="program-info">
-              <div class="program-name">Python for Beginners</div>
-              <div class="program-loc">Online · Free · Self-paced</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
-            </div>
-          </div>
-
-          <div class="program-card">
-            <div class="program-icon"><i class="ph ph-handshake"></i></div>
-            <div class="program-info">
-              <div class="program-name">Girls Who Code Summer Program</div>
-              <div class="program-loc">Online + Melbourne · Closes 30 Nov</div>
-              <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> Likely eligible</div>
-            </div>
-          </div>
-
-          <div class="btn-stack" style="padding: 16px 0 0;">
-            <button class="btn btn-primary" onclick="goTo('screen-14')">
-              Apply to a program
+            <div class="match-teaser">Came to Australia at 14 with no English. Now teaches robots to see.</div>
+            <div class="match-cta">
+              <span>Read her story</span>
               <i class="ph ph-arrow-right"></i>
-            </button>
-          </div>
-        </div>
-
-        <div class="spacer-md"></div>
-      </div>
-
-      <!-- =========== SCREEN 14: SMART APPLY =========== -->
-      <div class="screen" id="screen-14">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
-          </div>
-        </div>
-        <div class="nav-bar">
-          <button class="nav-back" onclick="goTo('screen-12')"><i class="ph ph-caret-left"></i> Back</button>
-        </div>
-
-        <div class="apply-intro">
-          <div class="apply-icon-large">
-            <i class="ph ph-sparkle"></i>
-          </div>
-          <div class="apply-title">Let's make this easier.</div>
-          <div class="apply-subtitle">We'll use your profile to pre-fill what we can. You stay in control of every word.
-          </div>
-        </div>
-
-        <div class="content">
-          <div class="reassurance" style="margin-bottom: 16px;">
-            <i class="ph ph-lock-simple"></i>
-            <div class="reassurance-text">Your data never leaves your device until you tap submit.</div>
-          </div>
-
-          <div class="import-cards">
-            <div class="import-card" onclick="goTo('screen-14b')">
-              <div class="import-card-icon"><i class="ph ph-user-circle"></i></div>
-              <div class="import-card-content">
-                <div class="import-card-title">
-                  Use my profile
-                  <span class="badge-popular">Recommended</span>
-                </div>
-                <div class="import-card-text">Auto-fills from your saved Elvera profile.</div>
-              </div>
-            </div>
-
-            <div class="import-card" onclick="goTo('screen-14b')">
-              <div class="import-card-icon"><i class="ph-fill ph-linkedin-logo"></i></div>
-              <div class="import-card-content">
-                <div class="import-card-title">Re-sync LinkedIn</div>
-                <div class="import-card-text">Pull the latest from your LinkedIn.</div>
-              </div>
-            </div>
-
-            <div class="import-card" onclick="goTo('screen-14c')">
-              <div class="import-card-icon"><i class="ph ph-pencil-simple-line"></i></div>
-              <div class="import-card-content">
-                <div class="import-card-title">Build it together</div>
-                <div class="import-card-text">No resume yet? We'll guide you with prompts.</div>
-              </div>
             </div>
           </div>
         </div>
 
-        <div class="spacer-md"></div>
-      </div>
-
-      <!-- =========== SCREEN 14B: IMPORT REVIEW =========== -->
-      <div class="screen" id="screen-14b">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
-          </div>
-        </div>
-        <div class="nav-bar">
-          <button class="nav-back" onclick="goTo('screen-14')"><i class="ph ph-caret-left"></i> Back</button>
-        </div>
-
-        <div class="page-header">
-          <div class="page-title">Review your application.</div>
-          <div class="page-subtitle">Edit anything before submitting.</div>
-        </div>
-
-        <div class="content">
-          <div class="info-card" style="margin-bottom: 12px;">
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-user"></i></div>
-              <div class="info-content">
-                <div class="info-label">Name</div>
-                <div class="info-value">Anooshey Khan</div>
-              </div>
-              <i class="ph ph-pencil-simple option-chevron"></i>
+        <div class="match-card">
+          <div class="match-photo purple">S</div>
+          <div class="match-info">
+            <div class="match-name">Sarah O'Connor</div>
+            <div class="match-role">Software Developer at Atlassian</div>
+            <div class="match-tags">
+              <span class="tag">ADHD</span>
+              <span class="tag">Late diagnosis</span>
             </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-graduation-cap"></i></div>
-              <div class="info-content">
-                <div class="info-label">Education</div>
-                <div class="info-value">University of Melbourne</div>
-              </div>
-              <i class="ph ph-pencil-simple option-chevron"></i>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-trophy"></i></div>
-              <div class="info-content">
-                <div class="info-label">Achievements</div>
-                <div class="info-value">3 items</div>
-              </div>
-              <i class="ph ph-pencil-simple option-chevron"></i>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-text-aa"></i></div>
-              <div class="info-content">
-                <div class="info-label">Personal statement</div>
-                <div class="info-value">Drafted from your profile</div>
-              </div>
-              <i class="ph ph-pencil-simple option-chevron"></i>
-            </div>
-          </div>
-
-          <div class="reassurance">
-            <i class="ph ph-info"></i>
-            <div class="reassurance-text">We've drafted your personal statement based on your story. Please edit in your
-              own voice.</div>
-          </div>
-
-          <div class="btn-stack" style="padding: 16px 0 0;">
-            <button class="btn btn-primary" onclick="goTo('screen-15')">
-              Submit application
-              <i class="ph ph-paper-plane-tilt"></i>
-            </button>
-          </div>
-        </div>
-
-        <div class="spacer-md"></div>
-      </div>
-
-      <!-- =========== SCREEN 14C: BUILD IT TOGETHER =========== -->
-      <div class="screen" id="screen-14c">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
-          </div>
-        </div>
-        <div class="nav-bar">
-          <button class="nav-back" onclick="goTo('screen-14')"><i class="ph ph-caret-left"></i> Back</button>
-        </div>
-
-        <div class="guided">
-          <div class="progress-track">
-            <div class="progress-segment active"></div>
-            <div class="progress-segment"></div>
-            <div class="progress-segment"></div>
-            <div class="progress-segment"></div>
-          </div>
-
-          <div class="guided-q">What's something you're proud of from school?</div>
-          <div class="guided-helper">Question 1 of 4</div>
-
-          <textarea class="guided-textarea"
-            placeholder="Maybe a project, a sports team, a club, or a time you helped someone…"></textarea>
-
-          <div class="tip-card">
-            <i class="ph ph-lightbulb"></i>
-            <div class="tip-text"><strong>Tip from Aaliyah:</strong> "It doesn't have to be an award — just something
-              that mattered to you."</div>
-          </div>
-
-          <div style="flex: 1;"></div>
-
-          <div class="btn-stack" style="padding: 16px 0;">
-            <button class="btn btn-primary" onclick="goTo('screen-15')">
-              Continue
+            <div class="match-teaser">Diagnosed with ADHD at 22. Found her superpower in code.</div>
+            <div class="match-cta">
+              <span>Read her story</span>
               <i class="ph ph-arrow-right"></i>
-            </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Missing story card -->
+        <div class="match-card" onclick="goTo('screen-missing')"
+          style="border:1.5px dashed var(--border-strong);background:var(--bg-secondary);">
+          <div class="match-photo" style="background:var(--bg-tertiary);color:var(--text-tertiary);">?</div>
+          <div class="match-info">
+            <div class="match-name" style="color:var(--text-secondary);">Your exact match</div>
+            <div class="match-role" style="color:var(--text-tertiary);">First Nations · Regional · Env. Science · Year
+              11</div>
+            <div class="match-teaser" style="color:var(--text-tertiary);font-style:italic;">We're looking for her. 47
+              users share your profile — 0 exact stories found yet.</div>
+            <div class="match-cta" style="color:var(--primary);">
+              <span>See the gap</span>
+              <i class="ph ph-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="spacer-md"></div>
+      </div>
+
+      <div class="tab-bar">
+        <div class="tab-item">
+          <i class="ph ph-house"></i>
+          <span class="tab-label">Home</span>
+        </div>
+        <div class="tab-item active">
+          <i class="ph-fill ph-compass"></i>
+          <span class="tab-label">Matches</span>
+        </div>
+        <div class="tab-item" onclick="goTo('screen-12')">
+          <i class="ph ph-bookmark-simple"></i>
+          <span class="tab-label">Programs</span>
+        </div>
+        <div class="tab-item" onclick="goTo('screen-profile')">
+          <i class="ph ph-user-circle"></i>
+          <span class="tab-label">Profile</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========== SCREEN 11: STORY DETAIL =========== -->
+    <div class="screen" id="screen-11">
+      <div class="story-hero">
+        <div class="story-hero-overlay">
+          <button onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i></button>
+          <button><i class="ph ph-heart"></i></button>
+        </div>
+        A
+      </div>
+
+      <div class="story-meta">
+        <div class="story-name">Aaliyah Rahman</div>
+        <div class="story-role">AI Engineer at CSIRO</div>
+        <div class="story-loc"><i class="ph ph-map-pin"></i> Melbourne, VIC</div>
+      </div>
+
+      <div class="story-section">
+        <div class="story-section-label">At your age, I was…</div>
+        <div class="story-section-text">Failing Year 11 advanced maths and convinced I wasn't a "STEM person." My
+          teacher suggested I drop to general maths.</div>
+      </div>
+
+      <div class="story-section">
+        <div class="story-section-label">What changed it for me</div>
+        <div class="story-section-text">I found a free YouTube channel teaching Python through making art. Suddenly
+          maths had a purpose — it made things happen on screen.</div>
+      </div>
+
+      <div class="timeline-section">
+        <div class="section-heading">Her journey</div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">2015</div>
+            <i class="ph ph-trend-down timeline-icon"></i>
+            <div class="timeline-text">Failed Year 11 advanced maths</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2017</div>
+            <i class="ph ph-laptop timeline-icon"></i>
+            <div class="timeline-text">Discovered Python through YouTube</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2019</div>
+            <i class="ph ph-graduation-cap timeline-icon"></i>
+            <div class="timeline-text">Accepted into Monash IT</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2023</div>
+            <i class="ph ph-briefcase timeline-icon"></i>
+            <div class="timeline-text">First job at CSIRO</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <i class="ph ph-microphone timeline-icon"></i>
+            <div class="timeline-text">Spoke at GovHack 2025</div>
           </div>
         </div>
       </div>
 
-      <!-- =========== SCREEN 15: CONFIRMATION =========== -->
-      <div class="screen" id="screen-15">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
+      <div class="quote-card">
+        <div class="quote-mark"><i class="ph-fill ph-quotes"></i></div>
+        <div class="quote-text">You don't have to be the smartest in the room. You just have to be the one who keeps
+          showing up.</div>
+        <div class="quote-author">— Aaliyah</div>
+      </div>
+
+      <div class="programs-section">
+        <div class="section-heading">What helped Aaliyah — available near you</div>
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-robot"></i></div>
+          <div class="program-info">
+            <div class="program-name">Robogals Workshop</div>
+            <div class="program-loc">Melbourne · 5km away</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
+          </div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-graduation-cap"></i></div>
+          <div class="program-info">
+            <div class="program-name">Monash IT Pathways</div>
+            <div class="program-loc">On campus</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
           </div>
         </div>
 
-        <div class="confirm">
-          <div class="confirm-icon">
-            <i class="ph-fill ph-check-circle"></i>
-          </div>
-          <div class="confirm-title">Application submitted!</div>
-          <div class="confirm-text">We'll review your submission and get back to you within 2 weeks. Aaliyah waited 6
-            weeks for her first yes — you've got this.</div>
-
-          <button class="btn btn-primary" onclick="goTo('screen-10')">
-            Back to matches
+        <div class="btn-stack" style="padding: 16px 0 0;">
+          <button class="btn btn-primary" onclick="goTo('screen-12')">
+            See all programs near you
             <i class="ph ph-arrow-right"></i>
           </button>
-          <button class="btn-text" onclick="goTo('screen-profile')">View my profile</button>
         </div>
       </div>
 
-      <!-- =========== SCREEN PROFILE =========== -->
-      <div class="screen" id="screen-profile">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
-          </div>
-        </div>
-        <div class="nav-bar">
-          <button class="nav-back" onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i> Back</button>
-          <button class="nav-action" onclick="goTo('screen-dashboard')"><i class="ph ph-gear"></i></button>
-        </div>
-
-        <div class="profile-hero">
-          <div class="profile-avatar">A</div>
-          <div class="profile-name">Anooshey Khan</div>
-          <div class="profile-tagline">University of Melbourne · Computer Science</div>
-        </div>
-
-        <div class="profile-section">
-          <div class="profile-section-header">
-            <div class="profile-section-title">My Profile</div>
-            <button class="edit-link"><i class="ph ph-pencil-simple"></i> Edit</button>
-          </div>
-
-          <div class="info-card">
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-map-pin"></i></div>
-              <div class="info-content">
-                <div class="info-label">Location</div>
-                <div class="info-value">Regional Victoria</div>
-              </div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-graduation-cap"></i></div>
-              <div class="info-content">
-                <div class="info-label">Stage</div>
-                <div class="info-value">University · 2nd year</div>
-              </div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-users-three"></i></div>
-              <div class="info-content">
-                <div class="info-label">Identity</div>
-                <div class="info-value">CALD · First in family</div>
-              </div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-code"></i></div>
-              <div class="info-content">
-                <div class="info-label">STEM interests</div>
-                <div class="info-value">Software · Data & AI</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="profile-section" style="padding-top: 0;">
-          <div class="profile-section-header">
-            <div class="profile-section-title">Imported Information</div>
-            <button class="edit-link">Re-sync</button>
-          </div>
-
-          <div class="info-card">
-            <div class="info-row">
-              <div class="info-icon" style="background: var(--primary-light); color: var(--primary);"><i
-                  class="ph-fill ph-linkedin-logo"></i></div>
-              <div class="info-content">
-                <div class="info-label">LinkedIn · Connected</div>
-                <div class="info-value">Last synced 2 hours ago</div>
-              </div>
-              <i class="ph-fill ph-check-circle" style="color: var(--success); font-size: 18px;"></i>
-            </div>
-            <div class="info-row">
-              <div class="info-icon" style="background: var(--primary-light); color: var(--primary);"><i
-                  class="ph ph-file-pdf"></i></div>
-              <div class="info-content">
-                <div class="info-label">Resume</div>
-                <div class="info-value">resume_2026.pdf</div>
-              </div>
-              <i class="ph-fill ph-check-circle" style="color: var(--success); font-size: 18px;"></i>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-trophy"></i></div>
-              <div class="info-content">
-                <div class="info-label">Achievements</div>
-                <div class="info-value">3 imported · 2 added</div>
-              </div>
-              <i class="ph ph-caret-right option-chevron"></i>
-            </div>
-          </div>
-        </div>
-
-        <div class="profile-section" style="padding-top: 0;">
-          <div class="profile-section-header">
-            <div class="profile-section-title">Saved & Tracking</div>
-          </div>
-
-          <div class="info-card">
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-heart"></i></div>
-              <div class="info-content">
-                <div class="info-label">Saved stories</div>
-                <div class="info-value">3 role models</div>
-              </div>
-              <i class="ph ph-caret-right option-chevron"></i>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="ph ph-bookmark-simple"></i></div>
-              <div class="info-content">
-                <div class="info-label">Programs</div>
-                <div class="info-value">2 applied · 4 saved</div>
-              </div>
-              <i class="ph ph-caret-right option-chevron"></i>
-            </div>
-          </div>
-        </div>
-
-        <div class="spacer-md"></div>
-
-        <div class="tab-bar">
-          <div class="tab-item" onclick="goTo('screen-10')">
-            <i class="ph ph-house"></i>
-            <span class="tab-label">Home</span>
-          </div>
-          <div class="tab-item" onclick="goTo('screen-10')">
-            <i class="ph ph-compass"></i>
-            <span class="tab-label">Matches</span>
-          </div>
-          <div class="tab-item" onclick="goTo('screen-12')">
-            <i class="ph ph-bookmark-simple"></i>
-            <span class="tab-label">Programs</span>
-          </div>
-          <div class="tab-item active">
-            <i class="ph-fill ph-user-circle"></i>
-            <span class="tab-label">Profile</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- =========== SCREEN DASHBOARD (Coordinator) =========== -->
-      <div class="screen" id="screen-dashboard">
-        <div class="status-bar">
-          <span class="status-time">9:41</span>
-          <div class="status-icons">
-            <i class="ph-fill ph-cell-signal-high"></i>
-            <i class="ph-fill ph-wifi-high"></i>
-            <i class="ph-fill ph-battery-full"></i>
-          </div>
-        </div>
-        <div class="nav-bar">
-          <button class="nav-back" onclick="goTo('screen-profile')"><i class="ph ph-caret-left"></i> Back</button>
-          <span class="nav-title">Coordinator View</span>
-          <span style="width: 32px;"></span>
-        </div>
-
-        <div class="page-header">
-          <div class="page-title">Missing Stories Map</div>
-          <div class="page-subtitle">Identity combinations with users searching but no role models yet.</div>
-        </div>
-
-        <div class="content">
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
-            <div class="dashboard-stat">
-              <div class="stat-label">Match Rate</div>
-              <div class="stat-value">73%</div>
-              <div class="stat-change">↑ from 41%</div>
-            </div>
-            <div class="dashboard-stat">
-              <div class="stat-label">Active Users</div>
-              <div class="stat-value">2,847</div>
-              <div class="stat-change">↑ 124 this week</div>
-            </div>
-          </div>
-
-          <div class="section-heading">Highest priority gaps</div>
-
-          <div class="info-card">
-            <div class="gap-row">
-              <div class="gap-bar">
-                <div class="gap-bar-fill" style="width: 95%;"></div>
-              </div>
-              <div class="gap-info">
-                <div class="gap-name">First Nations + Engineering</div>
-                <div class="gap-stats">47 searching · 1 story</div>
-              </div>
-              <i class="ph ph-caret-right gap-action"></i>
-            </div>
-            <div class="gap-row">
-              <div class="gap-bar">
-                <div class="gap-bar-fill" style="width: 80%;"></div>
-              </div>
-              <div class="gap-info">
-                <div class="gap-name">Disabled + LGBTQIA+ + Software</div>
-                <div class="gap-stats">32 searching · 0 stories</div>
-              </div>
-              <i class="ph ph-caret-right gap-action"></i>
-            </div>
-            <div class="gap-row">
-              <div class="gap-bar">
-                <div class="gap-bar-fill" style="width: 65%;"></div>
-              </div>
-              <div class="gap-info">
-                <div class="gap-name">CALD + Low income + Robotics</div>
-                <div class="gap-stats">28 searching · 2 stories</div>
-              </div>
-              <i class="ph ph-caret-right gap-action"></i>
-            </div>
-            <div class="gap-row">
-              <div class="gap-bar">
-                <div class="gap-bar-fill" style="width: 50%;"></div>
-              </div>
-              <div class="gap-info">
-                <div class="gap-name">Regional + Neurodivergent + AI</div>
-                <div class="gap-stats">19 searching · 2 stories</div>
-              </div>
-              <i class="ph ph-caret-right gap-action"></i>
-            </div>
-          </div>
-
-          <div class="btn-stack" style="padding: 16px 0 0;">
-            <button class="btn btn-primary">
-              Recruit role models
-              <i class="ph ph-paper-plane-tilt"></i>
-            </button>
-          </div>
-        </div>
-
-        <div class="spacer-lg"></div>
-      </div>
-
+      <div class="spacer-md"></div>
     </div>
 
-    <div class="frame-caption">Tap through the prototype · Use buttons below to jump screens</div>
-
-    <div class="nav-buttons">
-      <button class="nav-btn" onclick="goTo('screen-1')">1 · Splash</button>
-      <button class="nav-btn" onclick="goTo('screen-1b')">1b · Pick path</button>
-      <button class="nav-btn" onclick="goTo('screen-swipe')">Swipe</button>
-      <button class="nav-btn" onclick="goTo('screen-3')">Quiz</button>
-      <button class="nav-btn" onclick="goTo('screen-loading')">Loading</button>
-      <button class="nav-btn" onclick="goTo('screen-10')">Matches</button>
-      <button class="nav-btn" onclick="goTo('screen-11b')">Jirra</button>
-      <button class="nav-btn" onclick="goTo('screen-missing')">Missing</button>
-      <button class="nav-btn" onclick="goTo('screen-dashboard')">Dashboard</button>
+    <!-- =========== SCREEN 11C: STORY DETAIL - MAYA TORRES =========== -->
+    <div class="screen" id="screen-11c">
+      <div class="story-hero" style="background:linear-gradient(160deg,#C95F4A,#7a2e1e);">
+        <div class="story-hero-overlay">
+          <button onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i></button>
+          <button><i class="ph ph-heart"></i></button>
+        </div>
+        M
+      </div>
+      <div class="story-meta">
+        <div class="story-name">Maya Torres</div>
+        <div class="story-role">Cybersecurity Analyst at Telstra</div>
+        <div class="story-loc"><i class="ph ph-map-pin"></i> Bendigo, VIC (grew up there)</div>
+      </div>
+      <div class="story-section">
+        <div class="story-section-label">At your age, I was&hellip;</div>
+        <div class="story-section-text">In Year 11 in Bendigo, no idea what cybersecurity even was. I failed my first
+          coding unit and genuinely thought that was the universe telling me STEM wasn&rsquo;t for me. There were no
+          women who looked like me in any of the careers my school showed us.</div>
+      </div>
+      <div class="story-section">
+        <div class="story-section-label">What changed it for me</div>
+        <div class="story-section-text">I found a free online cybersecurity challenge — CTF competitions — and suddenly
+          it clicked. It felt like problem-solving, like puzzles. It wasn&rsquo;t about being the best coder. It was
+          about thinking differently. That was something I could do.</div>
+      </div>
+      <div class="timeline-section">
+        <div class="section-heading">Her journey</div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">2016</div>
+            <i class="ph ph-trend-down timeline-icon"></i>
+            <div class="timeline-text">Failed Year 11 coding unit. Nearly gave up.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2017</div>
+            <i class="ph ph-puzzle-piece timeline-icon"></i>
+            <div class="timeline-text">Discovered CTF cybersecurity competitions online</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2019</div>
+            <i class="ph ph-graduation-cap timeline-icon"></i>
+            <div class="timeline-text">Accepted into RMIT Cybersecurity degree</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2023</div>
+            <i class="ph ph-briefcase timeline-icon"></i>
+            <div class="timeline-text">Joined Telstra as a Cybersecurity Analyst</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <i class="ph ph-microphone timeline-icon"></i>
+            <div class="timeline-text">Now mentors regional CALD students into STEM</div>
+          </div>
+        </div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-mark"><i class="ph-fill ph-quotes"></i></div>
+        <div class="quote-text">Failing that test was not the end. It was just the wrong test. Find the version of STEM
+          that fits how your brain works &mdash; it exists.</div>
+        <div class="quote-author">&mdash; Maya</div>
+      </div>
+      <div class="programs-section">
+        <div class="section-heading">What helped Maya &mdash; available near you</div>
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-lock"></i></div>
+          <div class="program-info">
+            <div class="program-name">AustCyber Girls Academy</div>
+            <div class="program-loc">Online + Regional VIC &middot; Free</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
+          </div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-graduation-cap"></i></div>
+          <div class="program-info">
+            <div class="program-name">RMIT Cybersecurity Pathway</div>
+            <div class="program-loc">Melbourne &middot; Scholarship available</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> Likely eligible</div>
+          </div>
+        </div>
+        <div class="btn-stack" style="padding:16px 0 0;">
+          <button class="btn btn-primary" onclick="goTo('screen-12')">
+            See all programs near you
+            <i class="ph ph-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+      <div class="spacer-md"></div>
     </div>
+
+    <!-- =========== SCREEN 11B: STORY DETAIL - JIRRA BENNETT =========== -->
+    <div class="screen" id="screen-11b">
+      <div class="story-hero" style="background:linear-gradient(160deg,#4a7c6f,#1e3d34);">
+        <div class="story-hero-overlay">
+          <button onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i></button>
+          <button><i class="ph ph-heart"></i></button>
+        </div>
+        J
+      </div>
+      <div class="story-meta">
+        <div class="story-name">Jirra Bennett</div>
+        <div class="story-role">Environmental Scientist at CSIRO</div>
+        <div class="story-loc"><i class="ph ph-map-pin"></i> Mildura, VIC</div>
+      </div>
+      <div class="story-section">
+        <div class="story-section-label">At your age, I was&hellip;</div>
+        <div class="story-section-text">17 years old in Mildura, convinced that environmental science was for people
+          from Sydney or Melbourne &mdash; not someone like me. My school had no STEM club. I&rsquo;d never met a
+          scientist.</div>
+      </div>
+      <div class="story-section">
+        <div class="story-section-label">What changed it for me</div>
+        <div class="story-section-text">A Robogals volunteer came to our school. She was First Nations too. That was
+          the first time I&rsquo;d ever seen myself in this world. I found a regional scholarship online, applied, and
+          got in. That one moment changed everything.</div>
+      </div>
+      <div class="timeline-section">
+        <div class="section-heading">Her journey</div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">2014</div>
+            <i class="ph ph-question timeline-icon"></i>
+            <div class="timeline-text">Thought STEM wasn&rsquo;t for someone like her</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2016</div>
+            <i class="ph ph-lightbulb timeline-icon"></i>
+            <div class="timeline-text">Met a First Nations Robogals volunteer &mdash; the first mirror she ever had
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2018</div>
+            <i class="ph ph-graduation-cap timeline-icon"></i>
+            <div class="timeline-text">Won a regional STEM scholarship</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2022</div>
+            <i class="ph ph-briefcase timeline-icon"></i>
+            <div class="timeline-text">Joined CSIRO as an Environmental Scientist</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <i class="ph ph-microphone timeline-icon"></i>
+            <div class="timeline-text">Now mentors First Nations students in regional areas</div>
+          </div>
+        </div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-mark"><i class="ph-fill ph-quotes"></i></div>
+        <div class="quote-text">You don&rsquo;t need a thousand role models. You just need to see one person who looks
+          like you &mdash; once. That&rsquo;s enough to change everything.</div>
+        <div class="quote-author">&mdash; Jirra</div>
+      </div>
+      <div class="programs-section">
+        <div class="section-heading">What helped Jirra &mdash; available near you</div>
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-robot"></i></div>
+          <div class="program-info">
+            <div class="program-name">Robogals Workshop</div>
+            <div class="program-loc">Regional NSW &middot; Free</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
+          </div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-leaf"></i></div>
+          <div class="program-info">
+            <div class="program-name">CSIRO Indigenous STEM Pathway</div>
+            <div class="program-loc">National &middot; Fully funded</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify: First Nations</div>
+          </div>
+        </div>
+        <div class="btn-stack" style="padding:16px 0 0;">
+          <button class="btn btn-primary" onclick="goTo('screen-missing')">
+            What if no one exactly matches me?
+            <i class="ph ph-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+      <div class="spacer-md"></div>
+    </div>
+
+    <!-- =========== SCREEN MISSING: MISSING STORY ALERT =========== -->
+    <div class="screen" id="screen-missing">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <button class="nav-back" onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i> Back</button>
+      </div>
+      <div class="missing-content">
+        <div class="missing-icon">
+          <i class="ph ph-magnifying-glass"></i>
+        </div>
+        <div class="missing-title">You&rsquo;re a first.</div>
+        <div class="missing-text">We don&rsquo;t yet have a story from someone with your exact background.
+          That&rsquo;s not a failure &mdash; it&rsquo;s data. You&rsquo;ve just shown us exactly who we need to find
+          next.</div>
+        <div class="missing-card">
+          <div style="font-weight:600;margin-bottom:10px;font-size:14px;">Your profile combination:</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;">
+            <span
+              style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">First
+              Nations</span>
+            <span
+              style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">Regional
+              NSW</span>
+            <span
+              style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">Env.
+              Science</span>
+            <span
+              style="background:var(--primary-light);color:var(--primary);border-radius:20px;padding:4px 12px;font-size:12px;font-weight:500;">Year
+              11</span>
+          </div>
+          <div style="font-size:13px;color:var(--text-secondary);">47 users with this combination are searching. 0
+            exact stories available.</div>
+        </div>
+        <div
+          style="background:var(--secondary-light);border-radius:var(--radius-lg);padding:18px;text-align:left;margin-bottom:28px;width:100%;">
+          <div
+            style="font-size:14px;font-weight:600;color:var(--text-primary);margin-bottom:6px;display:flex;align-items:center;gap:8px;">
+            <i class="ph ph-bell" style="color:var(--secondary);"></i> Your profile is on our Missing Stories list.
+          </div>
+          <div style="font-size:13px;color:var(--text-secondary);line-height:1.6;">We&rsquo;re actively reaching out
+            to First Nations women in environmental science from regional areas. We&rsquo;ll notify you when we find
+            her.</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;width:100%;">
+          <button class="btn btn-primary" onclick="goTo('screen-dashboard')">
+            See the full gap map
+            <i class="ph ph-chart-bar"></i>
+          </button>
+          <button class="btn"
+            style="border:1.5px solid var(--border-strong);background:transparent;color:var(--text-primary);"
+            onclick="goTo('screen-10')">
+            Browse closest matches
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========== SCREEN 12: ACTION HUB =========== -->
+    <div class="screen" id="screen-12">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <button class="nav-back" onclick="goTo('screen-11')"><i class="ph ph-caret-left"></i> Back</button>
+      </div>
+
+      <div class="page-header">
+        <div class="page-title">Your next step</div>
+        <div class="page-subtitle">Personalised based on what worked for women like you.</div>
+      </div>
+
+      <div class="personalisation-banner">
+        <div class="personalisation-tags">
+          <i class="ph-fill ph-sparkle"></i>
+          <span>Regional VIC · First in family · Year 11</span>
+        </div>
+        <i class="ph ph-pencil-simple" style="color: var(--text-tertiary);"></i>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-chip active">All (12)</div>
+        <div class="filter-chip">Scholarships</div>
+        <div class="filter-chip">Workshops</div>
+        <div class="filter-chip">Mentorship</div>
+        <div class="filter-chip">Free courses</div>
+      </div>
+
+      <div class="content">
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-robot"></i></div>
+          <div class="program-info">
+            <div class="program-name">Robogals — Build Your First Robot</div>
+            <div class="program-loc">Melbourne · 5km · Free · Starts Feb</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify · Recommended by Aaliyah
+            </div>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-graduation-cap"></i></div>
+          <div class="program-info">
+            <div class="program-name">Monash IT Pathways Program</div>
+            <div class="program-loc">On campus · Fully funded</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify: First in family</div>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-code"></i></div>
+          <div class="program-info">
+            <div class="program-name">Python for Beginners</div>
+            <div class="program-loc">Online · Free · Self-paced</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> You qualify</div>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon"><i class="ph ph-handshake"></i></div>
+          <div class="program-info">
+            <div class="program-name">Girls Who Code Summer Program</div>
+            <div class="program-loc">Online + Melbourne · Closes 30 Nov</div>
+            <div class="program-qualify"><i class="ph-fill ph-check-circle"></i> Likely eligible</div>
+          </div>
+        </div>
+
+        <div class="btn-stack" style="padding: 16px 0 0;">
+          <button class="btn btn-primary" onclick="goTo('screen-14')">
+            Apply to a program
+            <i class="ph ph-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="spacer-md"></div>
+    </div>
+
+    <!-- =========== SCREEN 14: SMART APPLY =========== -->
+    <div class="screen" id="screen-14">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <button class="nav-back" onclick="goTo('screen-12')"><i class="ph ph-caret-left"></i> Back</button>
+      </div>
+
+      <div class="apply-intro">
+        <div class="apply-icon-large">
+          <i class="ph ph-sparkle"></i>
+        </div>
+        <div class="apply-title">Let's make this easier.</div>
+        <div class="apply-subtitle">We'll use your profile to pre-fill what we can. You stay in control of every word.
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="reassurance" style="margin-bottom: 16px;">
+          <i class="ph ph-lock-simple"></i>
+          <div class="reassurance-text">Your data never leaves your device until you tap submit.</div>
+        </div>
+
+        <div class="import-cards">
+          <div class="import-card" onclick="goTo('screen-14b')">
+            <div class="import-card-icon"><i class="ph ph-user-circle"></i></div>
+            <div class="import-card-content">
+              <div class="import-card-title">
+                Use my profile
+                <span class="badge-popular">Recommended</span>
+              </div>
+              <div class="import-card-text">Auto-fills from your saved Elvera profile.</div>
+            </div>
+          </div>
+
+          <div class="import-card" onclick="goTo('screen-14b')">
+            <div class="import-card-icon"><i class="ph-fill ph-linkedin-logo"></i></div>
+            <div class="import-card-content">
+              <div class="import-card-title">Re-sync LinkedIn</div>
+              <div class="import-card-text">Pull the latest from your LinkedIn.</div>
+            </div>
+          </div>
+
+          <div class="import-card" onclick="goTo('screen-14c')">
+            <div class="import-card-icon"><i class="ph ph-pencil-simple-line"></i></div>
+            <div class="import-card-content">
+              <div class="import-card-title">Build it together</div>
+              <div class="import-card-text">No resume yet? We'll guide you with prompts.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spacer-md"></div>
+    </div>
+
+    <!-- =========== SCREEN 14B: IMPORT REVIEW =========== -->
+    <div class="screen" id="screen-14b">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <button class="nav-back" onclick="goTo('screen-14')"><i class="ph ph-caret-left"></i> Back</button>
+      </div>
+
+      <div class="page-header">
+        <div class="page-title">Review your application.</div>
+        <div class="page-subtitle">Edit anything before submitting.</div>
+      </div>
+
+      <div class="content">
+        <div class="info-card" style="margin-bottom: 12px;">
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-user"></i></div>
+            <div class="info-content">
+              <div class="info-label">Name</div>
+              <div class="info-value">Anooshey Khan</div>
+            </div>
+            <i class="ph ph-pencil-simple option-chevron"></i>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-graduation-cap"></i></div>
+            <div class="info-content">
+              <div class="info-label">Education</div>
+              <div class="info-value">University of Melbourne</div>
+            </div>
+            <i class="ph ph-pencil-simple option-chevron"></i>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-trophy"></i></div>
+            <div class="info-content">
+              <div class="info-label">Achievements</div>
+              <div class="info-value">3 items</div>
+            </div>
+            <i class="ph ph-pencil-simple option-chevron"></i>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-text-aa"></i></div>
+            <div class="info-content">
+              <div class="info-label">Personal statement</div>
+              <div class="info-value">Drafted from your profile</div>
+            </div>
+            <i class="ph ph-pencil-simple option-chevron"></i>
+          </div>
+        </div>
+
+        <div class="reassurance">
+          <i class="ph ph-info"></i>
+          <div class="reassurance-text">We've drafted your personal statement based on your story. Please edit in your
+            own voice.</div>
+        </div>
+
+        <div class="btn-stack" style="padding: 16px 0 0;">
+          <button class="btn btn-primary" onclick="goTo('screen-15')">
+            Submit application
+            <i class="ph ph-paper-plane-tilt"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="spacer-md"></div>
+    </div>
+
+    <!-- =========== SCREEN 14C: BUILD IT TOGETHER =========== -->
+    <div class="screen" id="screen-14c">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <button class="nav-back" onclick="goTo('screen-14')"><i class="ph ph-caret-left"></i> Back</button>
+      </div>
+
+      <div class="guided">
+        <div class="progress-track">
+          <div class="progress-segment active"></div>
+          <div class="progress-segment"></div>
+          <div class="progress-segment"></div>
+          <div class="progress-segment"></div>
+        </div>
+
+        <div class="guided-q">What's something you're proud of from school?</div>
+        <div class="guided-helper">Question 1 of 4</div>
+
+        <textarea class="guided-textarea"
+          placeholder="Maybe a project, a sports team, a club, or a time you helped someone…"></textarea>
+
+        <div class="tip-card">
+          <i class="ph ph-lightbulb"></i>
+          <div class="tip-text"><strong>Tip from Aaliyah:</strong> "It doesn't have to be an award — just something
+            that mattered to you."</div>
+        </div>
+
+        <div style="flex: 1;"></div>
+
+        <div class="btn-stack" style="padding: 16px 0;">
+          <button class="btn btn-primary" onclick="goTo('screen-15')">
+            Continue
+            <i class="ph ph-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========== SCREEN 15: CONFIRMATION =========== -->
+    <div class="screen" id="screen-15">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+
+      <div class="confirm">
+        <div class="confirm-icon">
+          <i class="ph-fill ph-check-circle"></i>
+        </div>
+        <div class="confirm-title">Application submitted!</div>
+        <div class="confirm-text">We'll review your submission and get back to you within 2 weeks. Aaliyah waited 6
+          weeks for her first yes — you've got this.</div>
+
+        <button class="btn btn-primary" onclick="goTo('screen-10')">
+          Back to matches
+          <i class="ph ph-arrow-right"></i>
+        </button>
+        <button class="btn-text" onclick="goTo('screen-profile')">View my profile</button>
+      </div>
+    </div>
+
+    <!-- =========== SCREEN PROFILE =========== -->
+    <div class="screen" id="screen-profile">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <button class="nav-back" onclick="goTo('screen-10')"><i class="ph ph-caret-left"></i> Back</button>
+        <button class="nav-action" onclick="goTo('screen-dashboard')"><i class="ph ph-gear"></i></button>
+      </div>
+
+      <div class="profile-hero">
+        <div class="profile-avatar">A</div>
+        <div class="profile-name">Anooshey Khan</div>
+        <div class="profile-tagline">University of Melbourne · Computer Science</div>
+      </div>
+
+      <div class="profile-section">
+        <div class="profile-section-header">
+          <div class="profile-section-title">My Profile</div>
+          <button class="edit-link"><i class="ph ph-pencil-simple"></i> Edit</button>
+        </div>
+
+        <div class="info-card">
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-map-pin"></i></div>
+            <div class="info-content">
+              <div class="info-label">Location</div>
+              <div class="info-value">Regional Victoria</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-graduation-cap"></i></div>
+            <div class="info-content">
+              <div class="info-label">Stage</div>
+              <div class="info-value">University · 2nd year</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-users-three"></i></div>
+            <div class="info-content">
+              <div class="info-label">Identity</div>
+              <div class="info-value">CALD · First in family</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-code"></i></div>
+            <div class="info-content">
+              <div class="info-label">STEM interests</div>
+              <div class="info-value">Software · Data & AI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-section" style="padding-top: 0;">
+        <div class="profile-section-header">
+          <div class="profile-section-title">Imported Information</div>
+          <button class="edit-link">Re-sync</button>
+        </div>
+
+        <div class="info-card">
+          <div class="info-row">
+            <div class="info-icon" style="background: var(--primary-light); color: var(--primary);"><i
+                class="ph-fill ph-linkedin-logo"></i></div>
+            <div class="info-content">
+              <div class="info-label">LinkedIn · Connected</div>
+              <div class="info-value">Last synced 2 hours ago</div>
+            </div>
+            <i class="ph-fill ph-check-circle" style="color: var(--success); font-size: 18px;"></i>
+          </div>
+          <div class="info-row">
+            <div class="info-icon" style="background: var(--primary-light); color: var(--primary);"><i
+                class="ph ph-file-pdf"></i></div>
+            <div class="info-content">
+              <div class="info-label">Resume</div>
+              <div class="info-value">resume_2026.pdf</div>
+            </div>
+            <i class="ph-fill ph-check-circle" style="color: var(--success); font-size: 18px;"></i>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-trophy"></i></div>
+            <div class="info-content">
+              <div class="info-label">Achievements</div>
+              <div class="info-value">3 imported · 2 added</div>
+            </div>
+            <i class="ph ph-caret-right option-chevron"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-section" style="padding-top: 0;">
+        <div class="profile-section-header">
+          <div class="profile-section-title">Saved & Tracking</div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-heart"></i></div>
+            <div class="info-content">
+              <div class="info-label">Saved stories</div>
+              <div class="info-value">3 role models</div>
+            </div>
+            <i class="ph ph-caret-right option-chevron"></i>
+          </div>
+          <div class="info-row">
+            <div class="info-icon"><i class="ph ph-bookmark-simple"></i></div>
+            <div class="info-content">
+              <div class="info-label">Programs</div>
+              <div class="info-value">2 applied · 4 saved</div>
+            </div>
+            <i class="ph ph-caret-right option-chevron"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="spacer-md"></div>
+
+      <div class="tab-bar">
+        <div class="tab-item" onclick="goTo('screen-10')">
+          <i class="ph ph-house"></i>
+          <span class="tab-label">Home</span>
+        </div>
+        <div class="tab-item" onclick="goTo('screen-10')">
+          <i class="ph ph-compass"></i>
+          <span class="tab-label">Matches</span>
+        </div>
+        <div class="tab-item" onclick="goTo('screen-12')">
+          <i class="ph ph-bookmark-simple"></i>
+          <span class="tab-label">Programs</span>
+        </div>
+        <div class="tab-item active">
+          <i class="ph-fill ph-user-circle"></i>
+          <span class="tab-label">Profile</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========== SCREEN DASHBOARD (Coordinator) =========== -->
+    <div class="screen" id="screen-dashboard">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <i class="ph-fill ph-cell-signal-high"></i>
+          <i class="ph-fill ph-wifi-high"></i>
+          <i class="ph-fill ph-battery-full"></i>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <button class="nav-back" onclick="goTo('screen-profile')"><i class="ph ph-caret-left"></i> Back</button>
+        <span class="nav-title">Coordinator View</span>
+        <span style="width: 32px;"></span>
+      </div>
+
+      <div class="page-header">
+        <div class="page-title">Missing Stories Map</div>
+        <div class="page-subtitle">Identity combinations with users searching but no role models yet.</div>
+      </div>
+
+      <div class="content">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px;">
+          <div class="dashboard-stat">
+            <div class="stat-label">Match Rate</div>
+            <div class="stat-value">73%</div>
+            <div class="stat-change">↑ from 41%</div>
+          </div>
+          <div class="dashboard-stat">
+            <div class="stat-label">Active Users</div>
+            <div class="stat-value">2,847</div>
+            <div class="stat-change">↑ 124 this week</div>
+          </div>
+        </div>
+
+        <div class="section-heading">Highest priority gaps</div>
+
+        <div class="info-card">
+          <div class="gap-row">
+            <div class="gap-bar">
+              <div class="gap-bar-fill" style="width: 95%;"></div>
+            </div>
+            <div class="gap-info">
+              <div class="gap-name">First Nations + Engineering</div>
+              <div class="gap-stats">47 searching · 1 story</div>
+            </div>
+            <i class="ph ph-caret-right gap-action"></i>
+          </div>
+          <div class="gap-row">
+            <div class="gap-bar">
+              <div class="gap-bar-fill" style="width: 80%;"></div>
+            </div>
+            <div class="gap-info">
+              <div class="gap-name">Disabled + LGBTQIA+ + Software</div>
+              <div class="gap-stats">32 searching · 0 stories</div>
+            </div>
+            <i class="ph ph-caret-right gap-action"></i>
+          </div>
+          <div class="gap-row">
+            <div class="gap-bar">
+              <div class="gap-bar-fill" style="width: 65%;"></div>
+            </div>
+            <div class="gap-info">
+              <div class="gap-name">CALD + Low income + Robotics</div>
+              <div class="gap-stats">28 searching · 2 stories</div>
+            </div>
+            <i class="ph ph-caret-right gap-action"></i>
+          </div>
+          <div class="gap-row">
+            <div class="gap-bar">
+              <div class="gap-bar-fill" style="width: 50%;"></div>
+            </div>
+            <div class="gap-info">
+              <div class="gap-name">Regional + Neurodivergent + AI</div>
+              <div class="gap-stats">19 searching · 2 stories</div>
+            </div>
+            <i class="ph ph-caret-right gap-action"></i>
+          </div>
+        </div>
+
+        <div class="btn-stack" style="padding: 16px 0 0;">
+          <button class="btn btn-primary">
+            Recruit role models
+            <i class="ph ph-paper-plane-tilt"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="spacer-lg"></div>
+    </div>
+
+  </div>
+
+  <div class="frame-caption">Tap through the prototype · Use buttons below to jump screens</div>
+
+  <div class="nav-buttons">
+    <button class="nav-btn" onclick="goTo('screen-1')">1 · Splash</button>
+    <button class="nav-btn" onclick="goTo('screen-1b')">1b · Pick path</button>
+    <button class="nav-btn" onclick="goTo('screen-swipe')">Swipe</button>
+    <button class="nav-btn" onclick="goTo('screen-3')">Quiz</button>
+    <button class="nav-btn" onclick="goTo('screen-loading')">Loading</button>
+    <button class="nav-btn" onclick="goTo('screen-10')">Matches</button>
+    <button class="nav-btn" onclick="goTo('screen-11b')">Jirra</button>
+    <button class="nav-btn" onclick="goTo('screen-missing')">Missing</button>
+    <button class="nav-btn" onclick="goTo('screen-dashboard')">Dashboard</button>
+  </div>
   </div>
 
   <script>

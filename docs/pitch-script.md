@@ -1,4 +1,4 @@
-# Atlas — Pitch Script + Slide Notes
+# Elevra — Pitch Script + Slide Notes
 ### 3 minutes · 4 speakers · One story
 
 > **How to read this doc:**
@@ -59,7 +59,7 @@ The connection just isn't there.
 
 Every existing program has the same gap — discovery is manual. Matching is manual. And between workshops, there's nothing.
 
-[Person 3] — show them Atlas."
+[Person 3] — show them Elevra."
 
 ---
 
@@ -81,7 +81,7 @@ Every existing program has the same gap — discovery is manual. Matching is man
 
 *[Takes over the screen/laptop. Talks and navigates simultaneously. Keep pace — don't narrate every click.]*
 
-"This is Atlas.
+"This is Elevra.
 
 Jessie opens it for the first time. She gets two choices — browse, or get matched. She's curious, so she swipes first."
 
@@ -176,14 +176,14 @@ Match depth. How many identity overlaps did we find?
 Return visits. Did she come back two weeks later?
 And missing story count — because that number going down means we're winning.
 
-Atlas isn't a database of famous women.
+Elevra isn't a database of famous women.
 It's not another poster.
 
 It's a mirror — one that finally shows girls like Jessie that someone, somewhere, who looks like them, made it.
 
 And showed her exactly how.
 
-We're Atlas. Thank you."
+We're Elevra. Thank you."
 
 *[Step back. Smile. Done. Don't fill the silence.]*
 
@@ -192,7 +192,7 @@ We're Atlas. Thank you."
 **[SLIDE 5 — final slide, stays up during close]**
 > Full screen. Minimal.
 > 
-> App name: **Atlas**
+> App name: **Elevra**
 > Tagline: **"Find someone who looks like you, doing what you dream of."**
 > 
 > Bottom left: team names + roles
@@ -206,7 +206,7 @@ We're Atlas. Thank you."
 | From → To           | Handoff line                              | Action                             |
 | ------------------- | ----------------------------------------- | ---------------------------------- |
 | Person 1 → Person 2 | *"We built something that changes that."* | Person 1 looks at Person 2         |
-| Person 2 → Person 3 | *"[Name] — show them Atlas."*             | Person 3 takes laptop/clicker      |
+| Person 2 → Person 3 | *"[Name] — show them Elevra."*             | Person 3 takes laptop/clicker      |
 | Person 3 → Person 4 | *[stays on match screen, silent]*         | Person 4 starts speaking naturally |
 | Person 4 → Person 1 | *[steps back]*                            | Person 1 moves forward             |
 
@@ -220,7 +220,7 @@ We're Atlas. Thank you."
 | **2** | 3 stats, clean white                 | 25% / 36% / 16% + source                       |
 | **3** | Swipe vs Match diagram               | *"Two ways in. One outcome."*                  |
 | **4** | Missing Story + Dashboard screengrab | *"Every zero-match is a recruitment brief."*   |
-| **5** | App name + tagline                   | Atlas · team names · QR code                   |
+| **5** | App name + tagline                   | Elevra · team names · QR code                   |
 
 > **Note:** Slide 3 transitions to Figma immediately. The demo IS the presentation from 0:45 onwards. Don't go back to slides until Person 4's final lines.
 

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevra — Find someone who looks like you, doing what you dream of</title>
+<meta name="description" content="Elevra matches young women with STEM role models who share their specific lived experience — culture, location, disability, identity — instead of the same ten famous names on every poster.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --primary: #C95F4A;
+    --primary-dark: #A04634;
+    --primary-light: #FBEFEA;
+    --secondary: #6B9080;
+    --secondary-light: #EBF1ED;
+    --accent: #E8B14C;
+    --bg: #FFFFFF;
+    --bg-alt: #FAF8F5;
+    --bg-dark: #201E1C;
+    --text: #1C1C1E;
+    --text-soft: #6B6B70;
+    --text-faint: #A1A1A6;
+    --border: #E5E2DD;
+    --radius: 16px;
+    --radius-lg: 24px;
+    --max: 1080px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  img, iframe { max-width: 100%; }
+
+  /* Nav */
+  header.site {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.9); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .wordmark { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--primary-dark); text-decoration: none; }
+  nav ul { list-style: none; display: flex; gap: 28px; }
+  nav ul a { text-decoration: none; font-size: 14px; font-weight: 600; color: var(--text-soft); }
+  nav ul a:hover { color: var(--primary); }
+  .nav-cta {
+    background: var(--primary); color: #fff; padding: 9px 18px; border-radius: 999px;
+    font-size: 13px; font-weight: 700; text-decoration: none;
+  }
+  .nav-links-desktop { display: flex; align-items: center; gap: 28px; }
+  @media (max-width: 720px) { nav ul { display: none; } }
+
+  /* Hero */
+  .hero { padding: 76px 0 60px; background: linear-gradient(180deg, var(--bg-alt), var(--bg) 80%); }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; }
+  @media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; } }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--primary-dark); background: var(--primary-light);
+    padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+  }
+  h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.06; letter-spacing: -0.02em; font-weight: 800; }
+  h1 em { font-style: normal; color: var(--primary); }
+  .lede { margin-top: 18px; font-size: 18px; color: var(--text-soft); max-width: 46ch; }
+  .hero-ctas { margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; padding: 13px 24px; border-radius: 999px; text-decoration: none; border: 1px solid transparent; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
+  .btn-ghost:hover { border-color: var(--primary); color: var(--primary-dark); }
+  .hero-tags { margin-top: 26px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--text-faint); }
+
+  .hero-visual { display: flex; justify-content: center; }
+  .mini-card {
+    background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 20px; box-shadow: 0 20px 50px rgba(28,28,30,0.08); width: 280px;
+  }
+  .mini-card .tag { font-size: 11px; font-weight: 700; color: var(--secondary); background: var(--secondary-light); padding: 4px 10px; border-radius: 999px; display: inline-block; margin-bottom: 10px; }
+  .mini-card h3 { font-size: 16px; margin-bottom: 6px; }
+  .mini-card p { font-size: 13px; color: var(--text-soft); }
+  .mini-card .quote { margin-top: 14px; font-size: 13px; font-style: italic; color: var(--primary-dark); border-left: 3px solid var(--primary); padding-left: 10px; }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  .section-alt { background: var(--bg-alt); }
+  .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--secondary); margin-bottom: 10px; }
+  h2 { font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.01em; font-weight: 800; max-width: 20ch; }
+  .section-lede { margin-top: 14px; font-size: 16px; color: var(--text-soft); max-width: 62ch; }
+
+  /* Problem */
+  .whys { margin-top: 36px; counter-reset: why; display: flex; flex-direction: column; gap: 0; border-left: 2px solid var(--border); padding-left: 26px; }
+  .whys li { list-style: none; position: relative; padding: 14px 0; font-size: 15px; color: var(--text); }
+  .whys li::before {
+    counter-increment: why; content: counter(why);
+    position: absolute; left: -37px; top: 14px;
+    width: 22px; height: 22px; border-radius: 50%; background: var(--primary); color: #fff;
+    font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center;
+  }
+  .whys li b { color: var(--primary-dark); }
+
+  /* Feature grid */
+  .grid { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 860px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px;
+  }
+  .card .ico { font-size: 24px; margin-bottom: 14px; }
+  .card h3 { font-size: 16px; margin-bottom: 8px; }
+  .card p { font-size: 14px; color: var(--text-soft); }
+
+  /* Demo */
+  .demo-wrap { margin-top: 44px; display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: start; }
+  @media (max-width: 860px) { .demo-wrap { grid-template-columns: 1fr; } }
+  .phone-shell {
+    width: 320px; height: 690px; margin: 0 auto; background: #0a0a0a; border-radius: 46px; padding: 10px;
+    box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+  }
+  .phone-shell iframe {
+    width: 100%; height: 100%; border: none; border-radius: 38px; background: #fff;
+  }
+  .demo-copy h3 { font-size: 20px; margin-bottom: 10px; }
+  .demo-copy p { color: var(--text-soft); font-size: 15px; margin-bottom: 16px; }
+  .demo-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 22px; }
+  .demo-list li { font-size: 14px; padding-left: 22px; position: relative; }
+  .demo-list li::before { content: "→"; position: absolute; left: 0; color: var(--primary); font-weight: 700; }
+
+  /* Design system */
+  .swatches { margin-top: 36px; display: flex; gap: 16px; flex-wrap: wrap; }
+  .swatch { width: 140px; }
+  .swatch .chip { height: 80px; border-radius: 12px; margin-bottom: 8px; border: 1px solid rgba(0,0,0,0.06); }
+  .swatch .name { font-size: 13px; font-weight: 700; }
+  .swatch .hex { font-size: 12px; color: var(--text-faint); }
+
+  /* Process timeline */
+  .timeline { margin-top: 40px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  @media (max-width: 860px) { .timeline { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .timeline { grid-template-columns: 1fr; } }
+  .tstep { border-top: 3px solid var(--primary); padding-top: 14px; }
+  .tstep .n { font-size: 12px; font-weight: 800; color: var(--text-faint); }
+  .tstep h4 { font-size: 15px; margin: 4px 0 6px; }
+  .tstep p { font-size: 13px; color: var(--text-soft); }
+
+  .framework-row { margin-top: 30px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .fpill { font-size: 12px; font-weight: 700; color: var(--primary-dark); background: var(--primary-light); padding: 8px 14px; border-radius: 999px; }
+
+  /* Docs links */
+  .doclinks { margin-top: 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 720px) { .doclinks { grid-template-columns: 1fr; } }
+  .doclink { display: block; border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; text-decoration: none; color: var(--text); background: var(--bg); }
+  .doclink:hover { border-color: var(--primary); }
+  .doclink .lbl { font-size: 12px; font-weight: 700; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.03em; }
+  .doclink h4 { font-size: 15px; margin: 6px 0 4px; }
+  .doclink p { font-size: 13px; color: var(--text-soft); }
+
+  /* Team / footer */
+  footer { background: var(--bg-dark); color: #fff; padding: 56px 0 30px; }
+  footer .wrap { display: flex; flex-direction: column; gap: 30px; }
+  footer h2 { color: #fff; }
+  .team-row { display: flex; gap: 26px; flex-wrap: wrap; font-size: 14px; color: rgba(255,255,255,0.75); }
+  .foot-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 24px; font-size: 13px; color: rgba(255,255,255,0.55); }
+  .foot-links { display: flex; gap: 18px; }
+  .foot-links a { text-decoration: none; color: rgba(255,255,255,0.75); }
+  .foot-links a:hover { color: #fff; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap">
+    <a class="wordmark" href="#top">Elevra</a>
+    <div class="nav-links-desktop">
+      <ul>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#features">Product</a></li>
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#docs">Docs</a></li>
+      </ul>
+      <a class="nav-cta" href="prototype/index.html">Launch prototype</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Women in STEM: Education Hackathon</span>
+        <h1>It is hard to become what you cannot <em>see</em>.</h1>
+        <p class="lede">Elevra matches young women with STEM role models who share their specific lived experience — culture, location, disability, identity — instead of the same ten famous names on every poster.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="prototype/index.html">Launch the prototype</a>
+          <a class="btn btn-ghost" href="docs/problem-and-research.md">Read the case study</a>
+        </div>
+        <div class="hero-tags">
+          <span>4-person team</span>
+          <span>Built in 24 hours</span>
+          <span>HTML · CSS · JavaScript</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="mini-card">
+          <span class="tag">🎓 First in family · 🏞️ Regional</span>
+          <h3>Aaliyah Rahman</h3>
+          <p>AI Engineer at CSIRO — failed Year 11 maths, now builds language models.</p>
+          <p class="quote">"You don't have to be the smartest in the room. You just have to be the one who keeps showing up."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="problem">
+    <div class="wrap">
+      <div class="kicker">The problem — 5 Whys</div>
+      <h2>A business problem, walked back to a human one.</h2>
+      <p class="section-lede">Enterprise Design Thinking argues a problem well-stated is half-solved. Here's how a stated pipeline gap becomes the problem Elevra actually solves.</p>
+      <ol class="whys">
+        <li>Girls leave the STEM pipeline at a disproportionate rate — worse for intersectional groups.</li>
+        <li>They don't see a version of themselves <b>persisting</b> in a STEM career.</li>
+        <li>The role models they're shown don't reflect their specific background.</li>
+        <li>Programs default to the same small pool of well-known women, because manual matching doesn't scale.</li>
+        <li>No tool matches role models to students by <b>lived-experience overlap</b>, not gender alone.</li>
+        <li><b>So what:</b> build the matching tool — and treat "no match found" as signal, not silence.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="features" class="section-alt">
+    <div class="wrap">
+      <div class="kicker">Product</div>
+      <h2>Two doors in, one honest engine behind them.</h2>
+      <p class="section-lede">Swipe if you're just looking. Answer five questions if you want precision. Either way you land on the same transparent matching layer.</p>
+      <div class="grid">
+        <div class="card"><div class="ico">🔀</div><h3>Two ways in</h3><p>Swipe through stories with zero commitment, or run a 60-second identity quiz for precision matches — no one is forced to disclose before they're ready.</p></div>
+        <div class="card"><div class="ico">⚖️</div><h3>Transparent matching</h3><p>A weighted tag-overlap score, not a black-box model. Rare identity combinations are weighted higher, and the "why you matched" reasoning is shown in plain language.</p></div>
+        <div class="card"><div class="ico">🧭</div><h3>Her Path timeline</h3><p>Every story includes the barrier she faced at the user's exact age, the turning point, and a visual milestone timeline to her current role.</p></div>
+        <div class="card"><div class="ico">📭</div><h3>Missing Story alert</h3><p>A zero-match search isn't a dead end — it's logged as a recruitment brief and surfaced to program coordinators.</p></div>
+        <div class="card"><div class="ico">📎</div><h3>Smart Apply</h3><p>Scholarships and programs filtered to your profile, with a LinkedIn import, resume upload, or a guided no-resume conversation for students who have neither yet.</p></div>
+        <div class="card"><div class="ico">📊</div><h3>Coordinator dashboard</h3><p>Organisers see which identity combinations have demand but no stories available — the gap becomes a to-do list, not a mystery.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo">
+    <div class="wrap">
+      <div class="kicker">Live demo</div>
+      <h2>The prototype, running right here.</h2>
+      <div class="demo-wrap">
+        <div class="phone-shell">
+          <iframe src="prototype/index.html" title="Elevra interactive prototype" loading="lazy"></iframe>
+        </div>
+        <div class="demo-copy">
+          <h3>22 working screens, no backend required</h3>
+          <p>Built as a real clickable HTML/CSS/JS product for the hackathon demo, not a static mockup — every screen below is interactive inside the frame.</p>
+          <ul class="demo-list">
+            <li>Splash → pick your path → swipe or match quiz</li>
+            <li>Your matches → story detail → her path timeline</li>
+            <li>Missing Story alert for zero-match identity combinations</li>
+            <li>Take-action hub → program detail → Smart Apply</li>
+            <li>Saved library, profile, and coordinator dashboard</li>
+          </ul>
+          <a class="btn btn-primary" href="prototype/index.html">Open full-screen ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="kicker">Design system</div>
+      <h2>Warm, not clinical — on purpose.</h2>
+      <p class="section-lede">Terracotta and sage instead of the standard blue/purple SaaS default. This is a product about seeing yourself in someone else, not a dashboard.</p>
+      <div class="swatches">
+        <div class="swatch"><div class="chip" style="background:#C95F4A"></div><div class="name">Primary</div><div class="hex">#C95F4A</div></div>
+        <div class="swatch"><div class="chip" style="background:#6B9080"></div><div class="name">Secondary</div><div class="hex">#6B9080</div></div>
+        <div class="swatch"><div class="chip" style="background:#E8B14C"></div><div class="name">Accent</div><div class="hex">#E8B14C</div></div>
+        <div class="swatch"><div class="chip" style="background:#FAF8F5;border:1px solid #E5E2DD"></div><div class="name">Background</div><div class="hex">#FAF8F5</div></div>
+        <div class="swatch"><div class="chip" style="background:#1C1C1E"></div><div class="name">Text</div><div class="hex">#1C1C1E</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="kicker">Process</div>
+      <h2>One sprint, run as a real design-thinking loop.</h2>
+      <p class="section-lede">Built in ~24 hours by a 4-person team — an Agile sprint, not a phased plan, since requirements were being discovered in real time.</p>
+      <div class="timeline">
+        <div class="tstep"><div class="n">01</div><h4>Conceptualise</h4><p>Reframed the brief into a Hills statement (Who/What/Wow).</p></div>
+        <div class="tstep"><div class="n">02</div><h4>Iterate</h4><p>Two concepts explored in parallel — swipe browser vs. identity-match engine.</p></div>
+        <div class="tstep"><div class="n">03</div><h4>Converge</h4><p>Merged into one product: two doors, one shared story layer.</p></div>
+        <div class="tstep"><div class="n">04</div><h4>Build</h4><p>Built as a real clickable prototype, not static mockups.</p></div>
+        <div class="tstep"><div class="n">05</div><h4>Pitch</h4><p>Scripted a 4-speaker, 3-minute pitch around one persona's journey.</p></div>
+      </div>
+      <div class="framework-row">
+        <span class="fpill">Enterprise Design Thinking</span>
+        <span class="fpill">HEART framework</span>
+        <span class="fpill">Agile sprint</span>
+        <span class="fpill">Role–action–benefit user stories</span>
+        <span class="fpill">Risk register</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="docs" class="section-alt">
+    <div class="wrap">
+      <div class="kicker">Case study</div>
+      <h2>The full write-up.</h2>
+      <div class="doclinks">
+        <a class="doclink" href="docs/problem-and-research.md"><span class="lbl">Research</span><h4>Problem & Research</h4><p>5 Whys, Hills, personas, HEART metrics, risks.</p></a>
+        <a class="doclink" href="docs/design-and-ux.md"><span class="lbl">Design</span><h4>Design & UX</h4><p>Principles, user stories, journey map, IA, design tokens.</p></a>
+        <a class="doclink" href="docs/roadmap-and-process.md"><span class="lbl">Process</span><h4>Roadmap & Process</h4><p>How it was built, prioritised backlog, risk register.</p></a>
+        <a class="doclink" href="docs/product-history.md"><span class="lbl">History</span><h4>Product History</h4><p>How two early concepts merged into Elevra.</p></a>
+        <a class="doclink" href="docs/pitch-script.md"><span class="lbl">Pitch</span><h4>Pitch Script</h4><p>The 3-minute, 4-speaker hackathon pitch.</p></a>
+        <a class="doclink" href="https://devpost.com/software/elevra"><span class="lbl">Submission</span><h4>Devpost</h4><p>The official hackathon submission page.</p></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>Built by four people in one hackathon.</h2>
+      <div class="team-row" style="margin-top:14px;">
+        <span>Aleeya Ahmad</span><span>Sarah Salman</span><span>Anooshey Hassan</span><span>Kashaf Fatima</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Elevra · MIT Licensed</span>
+      <div class="foot-links">
+        <a href="https://github.com/aleeyaahmad5/WITSTEMHACKATHON">GitHub</a>
+        <a href="https://devpost.com/software/elevra">Devpost</a>
+        <a href="LICENSE">License</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
